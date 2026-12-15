@@ -39,20 +39,8 @@ Resonansi terjadi ketika periode gempa mendekati periode alami bangunan.
 Syarat: Python 3 dan library NumPy dan Matplotlib.
 
 ```bash
-pip install numpy matplotlib
-python simulasi_gempa_ghs.py
-```
-
-Di Windows, bila `pip` tidak dikenali, gunakan:
-
-```bash
-python -m pip install numpy matplotlib
-```
-
-Untuk menampilkan tabel hasil pengujian di terminal:
-
-```bash
-python simulasi_gempa_ghs.py --uji
+py install numpy matplotlib
+py simulasi_gempa.py
 ```
 
 Jalankan di VS Code, PyCharm, Spyder, atau terminal. Hindari Google Colab dan Jupyter, karena slider dan animasi tidak berjalan interaktif di sana.
@@ -86,19 +74,3 @@ Galat periode simulasi terhadap teori di bawah 0,004%. Hasil mode gempa sesuai t
 ## Keterbatasan
 
 Model memakai bangunan satu lantai, pegas linear, dan gempa sinusoidal. Gempa nyata mengandung banyak frekuensi, dan bangunan dengan simpangan besar sudah tidak linear. Hasil di sini menunjukkan kecenderungan fisika, bukan dasar desain struktur.
-
-## Struktur Repositori
-
-```
-simulasi_gempa_ghs.py          # source code program
-Laporan Simulasi GHS Gempa.pdf # laporan lengkap
-README.md
-```
-
-## Anggota Kelompok
-
-- Nama 1 (NIM)
-- Nama 2 (NIM)
-- Nama 3 (NIM)
-
-Video demonstrasi: (isi tautan video)
