@@ -1,15 +1,3 @@
-"""
-TUGAS FISIKA 1A - SIMULASI GERAK OSILASI
-Topik 1: Gerak Harmonik Sederhana (GHS) pada pegas horizontal
-Penerapan: respons bangunan satu lantai terhadap gempa
-
-Cara menjalankan:
-    pip install numpy matplotlib
-    python simulasi_gempa_ghs.py          -> simulasi interaktif
-    python simulasi_gempa_ghs.py --uji    -> tabel hasil pengujian
-
-Model: lantai bangunan = massa m, kolom = pegas horizontal berkekakuan k.
-"""
 import sys
 
 import numpy as np
